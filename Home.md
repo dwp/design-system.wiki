@@ -5,7 +5,7 @@
 We use Github flow to manage our workload.
 
 
-![GitHub flow diagram](/assets/images/github-flow.png)
+![GitHub flow diagram](/images/github-flow.png)
 
 
 
