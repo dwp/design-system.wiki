@@ -2,10 +2,10 @@
 
 ## Git workflow
 
-We use Github flow to manage our workload.
+We use [GitHub flow](https://docs.github.com/en/get-started/quickstart/github-flow#following-github-flow) to manage our workload.
 
 
-![GitHub flow diagram](/images/github-flow.png)
+![GitHub flow diagram](images/github-flow.png)
 
 
 
